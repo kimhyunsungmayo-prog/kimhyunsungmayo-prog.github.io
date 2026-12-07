@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="데이터와 영상을 다루는 신입 개발자 김현성의 포트폴리오"><title>KIMHYUNSUNG PORTFOLIO</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@800&display=swap">
+<style>
+:root{--ink:#14213a;--sub:#52607a;--line:#d3dce9;--bg:#f2f5f9;--accent:#1d56d8}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Pretendard,"Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg) radial-gradient(#d3dce9 1px,transparent 1.3px) 0 0/14px 14px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:8px 24px;padding:18px 6vw}
+header b{white-space:nowrap}
+nav{display:flex;gap:28px;color:var(--sub);font-size:15px;overflow-x:auto}
+nav a:hover{color:var(--accent)}
+.cover{height:calc(100vh - 64px);max-height:56vw;display:grid;place-content:center;margin:0 4%;background:#fff;border:1px solid var(--line);border-radius:24px;color:var(--ink);font:800 6.2vw/1.3 "JetBrains Mono",Consolas,monospace;transition:margin .8s ease,border-radius .8s ease}
+.cover.full{margin:0;border-radius:0}
+.cover span{display:block;white-space:pre}
+.cover i{font-style:normal;position:relative}
+.cover i.off{color:#0000}
+.cover i.cur::after{content:"_";position:absolute;left:100%;top:0;line-height:1;color:var(--accent);animation:blink 1s steps(1) infinite}
+.cover i.start::after{left:0}
+@keyframes blink{50%{opacity:0}}
+.wrap{max-width:1128px;margin:0 auto;padding:64px 24px}
+h2{font-size:38px;letter-spacing:-.03em;line-height:1.25;margin-bottom:28px}
+h3{font-size:24px;letter-spacing:-.02em;line-height:1.35}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px}
+.about{display:grid;grid-template-columns:1fr 240px;gap:64px;align-items:center}
+.about h2{font-size:46px;margin:10px 0 22px}
+.about p{color:var(--sub);font-size:17px}
+.photo{position:relative;display:grid;place-items:center;background:#e4eaf3;border:1px solid var(--line);border-radius:12px;overflow:hidden;color:var(--sub);font-size:15px}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.me{aspect-ratio:3/4}.shot{aspect-ratio:16/10}
+a.shot:hover{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.two h3{font-size:20px}
+.two p:last-child{color:var(--sub);margin-top:8px}
+.date{color:var(--accent);font-weight:600;font-size:15px;margin-bottom:4px}
+.award{display:flex;align-items:center;gap:32px}
+.award strong{font-size:34px;letter-spacing:-.02em;white-space:nowrap}
+.award p:last-child{color:var(--sub)}
+.group{font-size:26px;color:var(--accent);margin:44px 0 16px}
+.project{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;margin-bottom:20px}
+.project .sum{color:var(--sub);margin:10px 0 16px}
+.project ul{padding-left:20px;margin:6px 0 16px}
+.stack{font-size:15px;color:var(--sub)}
+.num{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:14px}
+.num b{display:block;font-size:26px;line-height:1.3}
+.num span{font-size:14px;color:var(--sub)}
+.skills p{font-size:17px}
+dl{display:grid;grid-template-columns:150px 1fr;gap:12px 0}
+dt{color:var(--accent);font-weight:600}
+@media(max-width:800px){header{flex-direction:column;align-items:flex-start;padding:12px 24px}nav{width:100%;gap:18px}html{scroll-padding-top:96px}
+.cover{height:60vh;max-height:none;font-size:7vw}.wrap{padding:44px 24px}.about,.two,.project{grid-template-columns:minmax(0,1fr);gap:24px}.about h2{font-size:34px}.me{width:200px}.award{flex-direction:column;align-items:flex-start;gap:8px}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}}
+</style></head><body>
+<header><b>KIMHYUNSUNG PORTFOLIO</b><nav><a href="#experience">Experiences</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#cert">Certification</a><a href="#contact">Contact</a></nav></header>
+<h1 class="cover" aria-label="HELLO WORLD! HYUNSUNG PORTFOLIO"><span>HELLO WORLD!</span><span>HYUNSUNG PORTFOLIO</span></h1>
+<section class="wrap about"><div><p>안녕하세요, 신입 개발자 김현성입니다.</p><h2>“왜 안 될까?”<br>끝까지 묻고 답을 찾습니다.</h2>
+<p>쿠팡 판매 상품의 매출과 입고를 1년 6개월 동안 관리하며, 숫자가 맞지 않으면 지난 기록을 거슬러 올라가 원인을 찾았습니다. 숫자 속에서 일의 흐름을 읽는 데 흥미를 느껴 데이터 분석을 배우기 시작했고, 지금은 데이터와 영상을 다루는 AI 서비스를 만듭니다. 쓰는 사람의 입장에서 먼저 생각하고, 결과는 숫자로 확인합니다.</p></div>
+<div class="photo me">프로필 사진<img src="images/profile.jpg" alt="김현성 프로필 사진" onerror="this.remove()"></div></section>
+
+<section class="wrap" id="experience"><h2>Overall Experiences</h2><div class="two">
+<div class="card"><p class="date">2026.06 ~ 2026.12</p><h3>2026 K-Digital Training AI 캠퍼스</h3><p>스마트인재개발원 지역산업연계 데이터 분석과정에서 기획, 데이터 분석, 영상 AI까지 세 번의 팀 프로젝트에 참여했습니다.</p></div>
+<div class="card"><p class="date">2026.10 ~ 2026.11</p><h3>2026 AI 공모전</h3><p>수업 진도를 놓친 수강생을 돕는 서비스 ‘코드 따라잡기(코따잡)’로 참가했습니다.</p></div></div>
+<h2 style="margin-top:64px">Awards</h2><div class="card award"><strong>우수상</strong><div><h3>2026 AI 공모전</h3><p>코드 따라잡기 (코따잡)</p></div></div></section>
+
+<section class="wrap" id="projects"><h2>Projects</h2>
+<h3 class="group" style="margin-top:0">Service Planning</h3>
+<article class="card project"><div class="photo shot">올영메이트 사진<img src="images/oliveyoung.png" alt="올리브영 직원의 업무 부담과 퇴사 원인 분석 차트" onerror="this.remove()"></div><div><p class="date">2026.07 ~ 2026.08</p><h3>AI 올영메이트</h3><p class="sum">올리브영 매장 직원의 업무 부담을 줄이기 위해, 반복 문의는 AI가 안내하고 직원에게는 진열 보충과 품절 위험을 알려 주는 서비스 기획입니다.</p><b>알아보려던 것</b><ul><li>매장 직원은 어떤 일을 가장 힘들어하는가?</li><li>직원은 무엇 때문에 퇴사하는가?</li><li>그중 AI로 줄일 수 있는 일은 무엇인가?</li></ul><b>분석 결과</b><ul><li>근무 후기 107건에서 육체적 부담(60건)과 정보·인지 부담(57건)이 가장 많이 나왔습니다.</li><li>퇴사 후기 129건(가상 데이터)에서는 상품 위치, 재고 관리, 고객 응대 순으로 많았습니다.</li><li>그래서 상품 위치 안내, 재고 알림, 상품 추천을 핵심 기능으로 정했습니다.</li></ul><b>담당 역할: 데이터 분석, UI/UX 설계</b><ul><li>세포라 공개 상품·리뷰 데이터 약 97만 건으로 고객의 관심이 몰리는 상품과 브랜드를 확인했습니다.</li><li>고객과 직원이 쓸 앱 화면을 Figma로 만들었습니다.</li></ul><p class="stack">Python, pandas, Figma</p><div class="num"><div><b>107건</b><span>근무 후기</span></div><div><b>129건</b><span>퇴사 후기 (가상 데이터)</span></div></div></div></article>
+<h3 class="group">Development</h3>
+<article class="card project"><a class="photo shot" href="https://github.com/dadadadadaru/code_ddarajabgi" target="_blank" rel="noopener" aria-label="코드 따라잡기 GitHub 열기">코따잡 사진<img src="images/kottajap_mockup.png" alt="코드 따라잡기 화면" onerror="this.remove()"></a><div><p class="date">2026.10 ~ 2026.11</p><h3>코드 따라잡기 (코따잡)</h3><p class="sum">강사 화면의 코드를 자동으로 읽어, 진도를 놓친 수강생에게 다음에 칠 코드와 설명을 보여 주는 학습 도우미입니다.</p><b>담당 역할: 데이터 수집 파이프라인, OCR 후처리, 오류 개선</b><ul><li>화면을 0.5초마다 캡처하고, 2초 동안 멈추면 코드 입력이 끝난 것으로 판단하게 했습니다.</li><li>글자 인식에서 사라지는 들여쓰기를 각 줄이 시작하는 위치로 되살렸습니다.</li><li>스크롤로 잘린 코드 칸은 앞부분이 같은 코드와 이어 붙이고, 도움말 창의 글자는 바탕 밝기로 찾아 뺐습니다.</li></ul><p class="stack">Python, OpenCV, PaddleOCR, NumPy, Pillow</p><div class="num"><div><b>30가지 설정</b><span>화면 변화 기준을 정하려고 비교한 수</span></div></div></div></article>
+<article class="card project"><a class="photo shot" style="aspect-ratio:1568/772" href="https://github.com/lee020304/safecast" target="_blank" rel="noopener" aria-label="SafeCast GitHub 열기">SafeCast 사진<img src="images/safecast_monitor.jpg" alt="SafeCast 관제 화면" onerror="this.remove()"></a><div><p class="date">2026.10 ~ 2026.12, 기업 연계</p><h3>SafeCast</h3><p class="sum">공장 카메라 영상에서 지게차 충돌 위험, 보호구 미착용, 화재·연기를 찾아 작업자와 관리자에게 알리는 산업안전 시스템입니다.</p><b>담당 역할: 데이터셋 구축, 모델 학습·성능 평가, 오탐 개선, DB 설계</b><ul><li>허리를 숙인 자세와 공장 작업모처럼 현장에서만 나오는 경우를 찾아 학습 데이터를 보완했습니다.</li><li>영상을 0.2초 간격의 프레임으로 나눠 작업자별로 추적하고, 최근 2초(10프레임) 중 5프레임 이상 미착용으로 판정될 때만 알리는 연속 프레임 판정 로직을 적용했습니다. 순간적인 오인식이 경보로 이어지는 일을 줄여 알림의 신뢰도를 높였습니다.</li></ul><p class="stack">Python, YOLO11, PyTorch, OpenCV, ByteTrack, Oracle</p><div class="num"><div><b>69% → 92%</b><span>공장 CCTV 데이터(AI Hub) 머리 분류 정확도</span></div><div><b>9개 → 0개</b><span>작업자 영상 24개 중 화재 오경보</span></div></div></div></article></section>
+
+<section class="wrap" id="skills"><h2>Skills</h2><div class="two skills">
+<div class="card"><h3>Language</h3><p>Python, JavaScript</p></div>
+<div class="card"><h3>Data & AI</h3><p>pandas, NumPy, YOLO, PyTorch, OpenCV, PaddleOCR, Pillow</p></div>
+<div class="card"><h3>Backend & Database</h3><p>FastAPI, Oracle</p></div>
+<div class="card"><h3>Tools</h3><p>Git, GitHub Pages, Notion, Figma</p></div></div></section>
+<section class="wrap" id="cert"><h2>Certification</h2><dl class="card"><dt>2026.11.17</dt><dd>AI-901, Microsoft</dd><dt>2026.09.19</dt><dd>프로그래밍기능사 필기 합격, 한국산업인력공단</dd></dl></section>
+<section class="wrap" id="contact"><h2>Contact</h2><p><a href="mailto:kimhyunsungmayo@gmail.com" style="color:var(--accent);font-weight:600;font-size:20px">kimhyunsungmayo@gmail.com</a></p></section>
+<script>
+// 첫 페이지: 타자 효과(반복) + 스크롤하면 화면이 양옆으로 꽉 참
+const cover=document.querySelector(".cover"),SPEED=110,HOLD=4000;
+cover.querySelectorAll("span").forEach(s=>{s.ariaHidden="true";s.innerHTML=[...s.textContent].map(c=>`<i>${c}</i>`).join("")});
+const ch=[...cover.querySelectorAll("i")];
+function show(n){ch.forEach((c,i)=>{c.className=(i>=n?"off ":"")+(i===Math.max(n-1,0)?"cur ":"")+(n===0&&i===0?"start":"")})}
+function type(n){show(n);setTimeout(()=>type(n<ch.length?n+1:0),n===ch.length?HOLD:n===12?600:SPEED)}
+matchMedia("(prefers-reduced-motion:reduce)").matches?show(ch.length):type(0);
+const grow=()=>cover.classList.toggle("full",scrollY>80);addEventListener("scroll",grow,{passive:true});grow();
+</script>
+</body></html>
